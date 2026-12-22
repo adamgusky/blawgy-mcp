@@ -4,6 +4,8 @@
 
 # Blawgy MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-adamgusky-blawgy-mcp-c3ea9751/badge.svg)](https://www.tensorblock.co/mcp/servers/github-adamgusky-blawgy-mcp-c3ea9751)
+
 Run your blog from Claude, ChatGPT, Cursor or your own agent.
 
 [Blawgy](https://blawgy.com) researches keywords, writes SEO articles and publishes them to your site (WordPress, Shopify, Webflow, Wix, Framer, Ghost, Duda or your own API) on a schedule. This MCP server gives an AI agent everything the dashboard can do. Read your Search Console traffic, run keyword research, build and reorder the content plan, write and edit articles, draft and approve updates to live posts, change images, products, locations and settings, manage guardrails, webhooks and your team.
